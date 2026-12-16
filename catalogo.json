@@ -1,0 +1,116 @@
+{
+  "apps": [
+    {
+      "nome": "Area de trabalho",
+      "pacote": "com.ninaos.launcher",
+      "versao": "0.8",
+      "descricao": "Tela inicial desktop do NinaOS",
+      "url": "https://raw.githubusercontent.com/Ronaldo-junio/ninaos-loja/main/apps/NinaOS-Launcher.apk",
+      "tamanho": "24 KB"
+    },
+    {
+      "nome": "Configuracoes",
+      "pacote": "com.ninaos.settings",
+      "versao": "0.3",
+      "descricao": "Rede, tela, som e armazenamento",
+      "url": "https://raw.githubusercontent.com/Ronaldo-junio/ninaos-loja/main/apps/NinaOS-Configuracoes.apk",
+      "tamanho": "16 KB"
+    },
+    {
+      "nome": "Arquivos",
+      "pacote": "com.ninaos.files",
+      "versao": "0.3",
+      "descricao": "Gerenciador de arquivos",
+      "url": "https://raw.githubusercontent.com/Ronaldo-junio/ninaos-loja/main/apps/NinaOS-Arquivos.apk",
+      "tamanho": "16 KB"
+    },
+    {
+      "nome": "Galeria",
+      "pacote": "com.ninaos.gallery",
+      "versao": "0.2",
+      "descricao": "Fotos da pasta NinaOS",
+      "url": "https://raw.githubusercontent.com/Ronaldo-junio/ninaos-loja/main/apps/NinaOS-Galeria.apk",
+      "tamanho": "16 KB"
+    },
+    {
+      "nome": "Camera",
+      "pacote": "com.ninaos.camera",
+      "versao": "0.3",
+      "descricao": "Foto e video com zoom e flash",
+      "url": "https://raw.githubusercontent.com/Ronaldo-junio/ninaos-loja/main/apps/NinaOS-Camera.apk",
+      "tamanho": "20 KB"
+    },
+    {
+      "nome": "Telefone",
+      "pacote": "com.ninaos.phone",
+      "versao": "0.2",
+      "descricao": "Teclado, contatos e recentes",
+      "url": "https://raw.githubusercontent.com/Ronaldo-junio/ninaos-loja/main/apps/NinaOS-Telefone.apk",
+      "tamanho": "16 KB"
+    },
+    {
+      "nome": "Mensagens",
+      "pacote": "com.ninaos.sms",
+      "versao": "0.2",
+      "descricao": "SMS em conversas",
+      "url": "https://raw.githubusercontent.com/Ronaldo-junio/ninaos-loja/main/apps/NinaOS-Mensagens.apk",
+      "tamanho": "20 KB"
+    },
+    {
+      "nome": "Relogio",
+      "pacote": "com.ninaos.clock",
+      "versao": "0.2",
+      "descricao": "Relogio, cronometro e temporizador",
+      "url": "https://raw.githubusercontent.com/Ronaldo-junio/ninaos-loja/main/apps/NinaOS-Relogio.apk",
+      "tamanho": "16 KB"
+    },
+    {
+      "nome": "Calculadora",
+      "pacote": "com.ninaos.calc",
+      "versao": "0.1",
+      "descricao": "Calculadora simples",
+      "url": "https://raw.githubusercontent.com/Ronaldo-junio/ninaos-loja/main/apps/NinaOS-Calculadora.apk",
+      "tamanho": "12 KB"
+    },
+    {
+      "nome": "Contatos",
+      "pacote": "com.ninaos.contacts",
+      "versao": "0.1",
+      "descricao": "Agenda de contatos",
+      "url": "https://raw.githubusercontent.com/Ronaldo-junio/ninaos-loja/main/apps/NinaOS-Contatos.apk",
+      "tamanho": "16 KB"
+    },
+    {
+      "nome": "Agenda",
+      "pacote": "com.ninaos.calendar",
+      "versao": "0.1",
+      "descricao": "Calendario e compromissos",
+      "url": "https://raw.githubusercontent.com/Ronaldo-junio/ninaos-loja/main/apps/NinaOS-Agenda.apk",
+      "tamanho": "16 KB"
+    },
+    {
+      "nome": "Navegador",
+      "pacote": "com.ninaos.browser",
+      "versao": "0.1",
+      "descricao": "Navegador leve",
+      "url": "https://raw.githubusercontent.com/Ronaldo-junio/ninaos-loja/main/apps/NinaOS-Navegador.apk",
+      "tamanho": "20 KB"
+    },
+    {
+      "nome": "Jogos",
+      "pacote": "com.ninaos.games",
+      "versao": "0.1",
+      "descricao": "Cobrinha, 2048 e memoria",
+      "url": "https://raw.githubusercontent.com/Ronaldo-junio/ninaos-loja/main/apps/NinaOS-Jogos.apk",
+      "tamanho": "24 KB"
+    },
+    {
+      "nome": "Loja",
+      "pacote": "com.ninaos.store",
+      "versao": "0.1",
+      "descricao": "Loja de aplicativos do NinaOS",
+      "url": "https://raw.githubusercontent.com/Ronaldo-junio/ninaos-loja/main/apps/NinaOS-Loja.apk",
+      "tamanho": "20 KB"
+    }
+  ]
+}
